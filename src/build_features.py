@@ -10,7 +10,7 @@ def get_spark():
              .appName("AzurePdM-Features")
              .config("spark.sql.shuffle.partitions", "8")
              .config("spark.driver.memory", "4g")
-             .config("spark.hadoop.fs.defaultFS", "file:///") # <--- ВАЖНО
+             .config("spark.hadoop.fs.defaultFS", "file:///")
              .getOrCreate())
     spark.sparkContext.setLogLevel("WARN")
     return spark
