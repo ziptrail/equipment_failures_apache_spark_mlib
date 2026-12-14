@@ -71,7 +71,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 3. Запуск инфраструктуры (кратко)
+### 3. Запуск инфраструктуры
 
 Убедитесь, что у вас запущены **ZooKeeper**, **Kafka Broker** и **Apache NiFi**. В NiFi должны быть настроены 5 цепочек перекладывания данных из `raw_` в `clean_` топики.
 
