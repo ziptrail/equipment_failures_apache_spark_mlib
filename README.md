@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
 [![Apache Spark](https://img.shields.io/badge/Apache%20Spark-3.5.0-orange.svg)](https://spark.apache.org/)
-[![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-3.3.1-black.svg)](https://kafka.apache.org/)
+[![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-3.3.1-green.svg)](https://kafka.apache.org/)
 [![Apache NiFi](https://img.shields.io/badge/Apache%20NiFi-1.14+-blueviolet.svg)](https://nifi.apache.org/)
 
 ## О проекте
