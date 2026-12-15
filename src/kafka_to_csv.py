@@ -21,18 +21,18 @@ OUTPUT = {
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--brokers', default='192.168.0.188:9092')
+    ap.add_argument('--brokers', default='10.8.0.18:9092')
     args = ap.parse_args()
 
     spark = (SparkSession.builder.appName('KafkaToCSV').master('local[2]')
              .config('spark.driver.memory', '2g').getOrCreate())
     spark.sparkContext.setLogLevel('WARN')
 
-    raw_dir = '/home/student/pdm_project/data/raw'
+    raw_dir = 'data/raw'
     os.makedirs(raw_dir, exist_ok=True)
 
     for kind, schema in SCHEMAS.items():
-        topic = f'clean_{kind}'
+        topic = f'student34691_kochelaev_clean_{kind}'
         print(f'\nЧитаем {topic}...', flush=True)
         
         df = (spark.read.format('kafka')
