@@ -19,7 +19,7 @@ TOPIC_MAP = {
 #}
 
 #conf = {'bootstrap.servers': 'localhost:9092'}
-conf = {'bootstrap.servers': '192.168.0.188:9092', 'queue.buffering.max.messages': 1000000, 'queue.buffering.max.kbytes': 1048576}
+conf = {'bootstrap.servers': '10.8.0.18:9092', 'queue.buffering.max.messages': 1000000, 'queue.buffering.max.kbytes': 1048576}
 producer = Producer(conf)
 
 def read_telemetry():
