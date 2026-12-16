@@ -7,6 +7,3 @@ metastore_db/
 *.log
 .DS_Store
 Thumbs.db
-data/processed/
-outputs/models/
-outputs/figures/*.csv
